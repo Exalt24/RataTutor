@@ -20,7 +20,7 @@ python-docx==1.2.0
 python-pptx==1.0.2
 XlsxWriter>=3.2.0
 lxml>=6.1.3
-pillow>=11.2.0
+pillow>=13.0.0
 
 # OpenAI API (with flexible dependencies)
 openai>=3.59.0
