@@ -11,11 +11,11 @@ whitenoise==6.12.0
 sqlparse==0.6.1
 
 # Cloudinary for file storage
-cloudinary==1.47.0
+cloudinary==1.48.0
 django-cloudinary-storage==0.3.0
 
 # Document processing
-pypdf==7.3.1
+pypdf==7.4.0
 python-docx==1.2.0
 python-pptx==1.0.2
 XlsxWriter>=3.3.5
