@@ -59,4 +59,4 @@ packaging>=26.4
 PyJWT>=2.15.1
 six>=1.17.0
 tzdata>=2026.6
-asgiref>=3.13.0
+asgiref>=3.14.0
